@@ -1,5 +1,7 @@
 # Superstore Sales Dashboard
 
+**Live app:** https://sales-dashboard-kluwrlsw3xess8sbefxdjj.streamlit.app/
+
 An interactive Streamlit dashboard for the Tableau **Sample Superstore** dataset:
 9,994 order lines from a US office-supply retailer, Jan 2015 – Dec 2018, about $2.3M in revenue.
 
